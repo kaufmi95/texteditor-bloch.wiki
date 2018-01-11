@@ -40,10 +40,13 @@ Kategorien wurden in zwei Teile gegliedert.
 		`panel2.add(deletePictureButton)`
 2. Teil:   
 Wird durch horizontalen Abstand getrennt.   
-		`panel2.add(Box.createHorizontalStrut(75));`
-		`panel2.add(textAlignComboBox__);`
-		`panel2.add(fontSizeComboBox__);`
-		`panel2.add(fontFamilyComboBox__);	`
+`panel2.add(Box.createHorizontalStrut(75));`   
+
+`panel2.add(textAlignComboBox__);`   
+
+`panel2.add(fontSizeComboBox__);`   
+
+`panel2.add(fontFamilyComboBox__);	`
    
 Wird für restliche Buttons wiederholt.   
    
