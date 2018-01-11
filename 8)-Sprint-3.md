@@ -65,3 +65,4 @@ User Story 6 konnte zeitlich nicht realisiert werden.
 
 ## d) Testfälle
 
+Kann ich auf die Befehle der Kategorien zugreifen bzw. sie bedienen?
