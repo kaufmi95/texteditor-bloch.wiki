@@ -47,6 +47,7 @@ Jpanel erstellen:
 
    
 Änderung der Schriftart und Schriftgrösse:   
+
 ` Font font = new Font("Arial Hebrew", Font.BOLD,10)`
 
 ## d) Testfälle
