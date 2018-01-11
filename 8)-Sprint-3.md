@@ -31,15 +31,26 @@ Anstelle der schriftlichen Befehlen befindnen sich Bilder. Diese Bilder represen
 Beispiel: Cut-Funktion --> Schere
 
 ## c) Dokumentation wichtiger Code Snippets
+   
 
-Kategorien wurden in zwei Teile gegliedert.
+Kategorien wurden in zwei Teile gegliedert.   
+1. Teil:     
+   
+ 
+`JPanel panel2 = new JPanel(new FlowLayout(FlowLayout.LEFT));`   
+   
 
-1. Teil:   
-		`JPanel panel2 = new JPanel(new FlowLayout(FlowLayout.LEFT));`
-		`panel2.add(insertPictureButton);`
-		`panel2.add(deletePictureButton)`
-2. Teil:   
-Wird durch horizontalen Abstand getrennt.   
+`panel2.add(insertPictureButton);`   
+   
+
+`panel2.add(deletePictureButton)`   
+   
+
+2. Teil:     
+ 
+Wird durch horizontalen Abstand getrennt.    
+   
+
 `panel2.add(Box.createHorizontalStrut(75));`   
 
 `panel2.add(textAlignComboBox__);`   
