@@ -65,5 +65,6 @@ User Story 6 konnte zeitlich nicht realisiert werden.
 
 ## d) Testfälle
 
-Sind die Befehle der Kategorien Schriftart und Einfügen ersichtlich?
+Sind die Befehle der Kategorien Schriftart und Einfügen ersichtlich?   
+
 Kann ich auf die Befehle zugreifen bzw. die Buttons bedienen?
