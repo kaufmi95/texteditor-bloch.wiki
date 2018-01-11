@@ -6,9 +6,9 @@
 
 ### Tasks:
 User Story 4:
-* Zusätzliches JPanel mit den überschriften erstellen.
-* Beide Überschriften im JPanel erstellen.
-* Schriftart und Schriftgrösse ändern
+* Zusätzliches JPanel mit den überschriften erstellen. (15 Minuten)
+* Beide Überschriften im JPanel erstellen. (35 Minuten)
+* Schriftart und Schriftgrösse ändern (10 Minuten)
 
 ## b) Anreicherung der User-Stories
 
